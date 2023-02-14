@@ -1,6 +1,6 @@
 ## FAQ
 ### 声質が指定したものじゃない(そのひとつ下の声質になってる)
-```config.json```の```JapaneseOnly```と棒読みちゃんの設定に問題がある可能性があります。[こちら](https://github.com/apxxxxxxe/Bouyomi/wiki/config.json%E3%81%AB%E3%82%88%E3%82%8B%E8%A8%AD%E5%AE%9A%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6#japaneseonly)を参照のこと。
+```config.json```の```JapaneseOnly```と棒読みちゃんの設定に問題がある可能性があります。[こちら](https://github.com/apxxxxxxe/Bouyomi/wiki/config.json%E3%81%AB%E3%82%88%E3%82%8B%E8%A8%AD%E5%AE%9A%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6#japaneseonly)をご確認ください。
 
 ### ゴーストの3人目の声質選択肢が表示されない
 Bouyomiはゴーストのdescript.txtの```sakura.name``` ```kero.name``` ```char*.name``` を読み取って選択肢を表示します。  
