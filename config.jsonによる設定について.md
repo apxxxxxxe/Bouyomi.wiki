@@ -1,4 +1,4 @@
-**※以下はv1.4.0以前の情報です。最新情報の更新をお待ち下さい。**
+**※以下は最新版における情報です。インストールされているバージョンが最新版であることをご確認ください。**
 
 ## 設定の解説
 Bouyomiにはいくつか設定可能な項目があり、それは```config.json```というファイル内に記述されています。
@@ -9,8 +9,8 @@ Bouyomiにはいくつか設定可能な項目があり、それは```config.jso
  
 このファイルを編集することで設定の変更ができます。
 
-![image](https://user-images.githubusercontent.com/39634779/209561257-114439a9-3908-4078-8f21-4652fba0e431.png)  
-config.jsonをエディタ(VSCode)で開いた様子
+![image](https://github.com/apxxxxxxe/Bouyomi/assets/39634779/e82cf510-2624-46ee-b7c1-f7224f629b31)  
+config.jsonをエディタ(notepad.exe)で開いた様子
 
 ### (余談)JSONについて
 設定ファイルは[JSON](https://www.json.org/json-ja.html)という形式で記述されています。データ形式の一種ですが、これを設定するために特別な知識は今回必要ありません。  
@@ -18,22 +18,19 @@ config.jsonをエディタ(VSCode)で開いた様子
 
 ## 設定項目について
 現在```config.json```では以下の2項目が設定可能です。
-- ```NoWordPhrase```
+- ```BouyomichanPath```
 - ```JapaneseOnly```
 
 以下で詳細を解説します。
 
-### NoWordPhrase
-default: ```"んん"```
+### BouyomiChanPath
+default: ```[]```
 
-```NoWordPhrase```は「無言セリフを代替する文字列」を指定しています。  
-ここでの無言セリフとは、「……。」などの文の初めから終わりまで読み上げる音がない文字列です。  
+```BouyomiChanPath```はプラグインが起動するタイミングにあわせて起動するプログラムを指定することができます。  
+BouyomiChan.exeなどを指定することによって、手動でこれらの連携ソフトを起動する手間を省くことができます。
 
-無言セリフは特にSAPI For VOICEVOXに送信する場合エラーとなるため、代わりのセリフに置き換える必要があります。  
-
-```NoWordPhrase```のデフォルト値は```"んん"```です。  
-つまり、「……。あ、呼んだ？」というトークは、「んん　あ　よんだ？」という音声に合成されます。  
-Bouyomi製作者の独断によって設定した値であるため、ユーザの方々が違和感を感じた場合のために設定で変更可能としました。  
+![image](https://github.com/apxxxxxxe/Bouyomi/assets/39634779/df88fbf3-9b8f-49b2-b656-d82816a6c4ac)  
+BouyomiChanPathの設定例
 
 ### JapaneseOnly
 default: ```true```
