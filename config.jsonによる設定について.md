@@ -9,7 +9,7 @@ Bouyomiにはいくつか設定可能な項目があり、それは```config.jso
  
 このファイルを編集することで設定の変更ができます。
 
-![image](https://github.com/apxxxxxxe/Bouyomi/assets/39634779/e82cf510-2624-46ee-b7c1-f7224f629b31)  
+![image](https://github.com/apxxxxxxe/Bouyomi/assets/39634779/1dbef06d-fafb-4568-9468-bd5fe9637fdf)  
 config.jsonをエディタ(notepad.exe)で開いた様子
 
 ### (余談)JSONについて
@@ -17,11 +17,23 @@ config.jsonをエディタ(notepad.exe)で開いた様子
 プログラムに読んでもらいやすいような形式で書いてあるだけだと理解していただければ結構です。
 
 ## 設定項目について
-現在```config.json```では以下の2項目が設定可能です。
+現在```config.json```では以下の3項目が設定可能です。
+- ```NoVoiceByDefault```
 - ```BouyomichanPath```
 - ```JapaneseOnly```
 
 以下で詳細を解説します。
+
+### NoVoiceByDefault
+default: ```false```
+
+![image](https://github.com/apxxxxxxe/Bouyomi/assets/39634779/780807b9-1d5f-4933-961d-0e0f92ae5166)
+![image](https://github.com/apxxxxxxe/Bouyomi/assets/39634779/e08abac3-782e-4f5e-a158-52d65bbd340a)
+
+Bouyomiにおいて、デフォルトの状態では棒読みちゃん上で指定した声質で読み上げるようになっています。  
+しかし、ゴーストを切り替えた直後などに意図しない声質で読み上げられるのを避けたい場合、本項目を`true`にすることで問題を解決できます。
+
+これを`true`にすると、デフォルトの声質が`棒読みちゃん上で指定(デフォルト)`から`読み上げなし`になり、Bouyomi上で明示的に声質を指定するまで読み上げられなくなります。
 
 ### BouyomiChanPath
 default: ```[]```
